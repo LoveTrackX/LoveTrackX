@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LoveTrackX | Links</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f0f0f, #1a1a1a, #2c2c2c);
+      color: white;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    h1 {
+      font-size: 2.5rem;
+      margin-bottom: 30px;
+      animation: fadeInDown 1s ease forwards;
+    }
+
+    .links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      animation: fadeInUp 1.5s ease forwards;
+    }
+
+    a {
+      display: block;
+      width: 260px;
+      padding: 15px;
+      text-align: center;
+      text-decoration: none;
+      color: white;
+      border-radius: 14px;
+      font-size: 18px;
+      font-weight: 600;
+      transition: 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+    }
+
+    a:hover {
+      transform: scale(1.08);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.5);
+    }
+
+    .insta { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #bc1888, #833ab4); }
+    .tg { background: #0088cc; }
+    .yt { background: #ff0000; }
+    .twitch { background: #9146ff; }
+
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(40px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Анимированные фоновые круги */
+    .circle {
+      position: absolute;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+      animation: float 10s infinite ease-in-out;
+      z-index: 0;
+    }
+
+    .circle:nth-child(1) { width: 200px; height: 200px; top: 10%; left: 20%; animation-duration: 18s; }
+    .circle:nth-child(2) { width: 300px; height: 300px; bottom: 15%; right: 15%; animation-duration: 22s; }
+    .circle:nth-child(3) { width: 150px; height: 150px; top: 50%; right: 30%; animation-duration: 15s; }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-30px); }
+      100% { transform: translateY(0); }
+    }
+
+    .content { position: relative; z-index: 1; }
+  </style>
+</head>
+<body>
+  <!-- Фоновые круги -->
+  <div class="circle"></div>
+  <div class="circle"></div>
+  <div class="circle"></div>
+
+  <div class="content">
+    <h1>LoveTrackX</h1>
+    <div class="links">
+      <a href="https://www.instagram.com/maksik.k.kk?igsh=MW5raGZveWdqcWVkNg==" class="insta" target="_blank">Instagram</a>
+      <a href="https://t.me/+6-s_oBe4JRUxYjMy" class="tg" target="_blank">Telegram Musik</a>
+      <a href="https://www.youtube.com/@Love_Track-x4f" class="yt" target="_blank">YouTube</a>
+      <a href="https://twitch.tv/lovetrackx" class="twitch" target="_blank">Twitch</a>
+    </div>
+  </div>
+</body>
+</html>
